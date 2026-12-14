@@ -9,7 +9,7 @@ Assistant Professor\n
 [https://funh.hkust-gz.edu.cn/academics/microelectronics/faculty-members/ Microelectronics Thrust, Function Hub]\n
 [https://hkust-gz.edu.cn/ The Hong Kong University of Science and Technology (Guangzhou)]\n
 {{<span class="social-icons profile-icons"><a href="https://scholar.google.com/citations?user=tGKoPtkAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener"><img src="img/logo-scholar.svg" alt="Google Scholar" title="Google Scholar" /></a><a href="https://github.com/ShiningSord" target="_blank" rel="noopener"><img src="img/logo-github.svg" alt="GitHub" title="GitHub" /></a><a href="https://orcid.org/0009-0000-8179-0996" target="_blank" rel="noopener"><img src="img/logo-orcid.svg" alt="ORCID" title="ORCID" /></a></span>}}\n
-[cv.pdf?v=20261115 *Resume\/CV*] (as of November, 2026)
+[cv.pdf?v=20261214 *Resume\/CV*] (as of December, 2026)
 ~~~
 
 == Biography
@@ -60,18 +60,18 @@ My research focuses on large language models and generative AI for chip design a
 \* denotes equal contribution; {{&dagger;}} denotes corresponding author.
 
 === Selected preprints
-- \[P1\] *Zixiao Wang*, Tianshu Hou, Chenghan Wang, Zhen Zhuang, Leilei Jin, Tsung-Yi Ho, Farzan Farnia, Bei Yu, “FasterRW: An Efficient Prior-Assisted Random Walk Solver for Thermal Analysis”, 2026. ([papers/P1-FasterRW.pdf pdf]) ([https://github.com/ShiningSord/FastRW code])
+- \[P1\] *Zixiao Wang*, Tianshu Hou, Chenghan Wang, Zhen Zhuang, Leilei Jin, Tsung-Yi Ho, Farzan Farnia, Bei Yu, “[https://arxiv.org/abs/2611.08490 FasterRW: An Efficient Prior-Assisted Random Walk Solver for Thermal Analysis]”, 2026. ([papers/P1-FasterRW.pdf pdf]) ([https://github.com/ShiningSord/FastRW code])
 
 === Conference papers
 - \[C20\] Xiangci Li, Yihan Wen, Yifan Shi, *Zixiao Wang*, Fan Tang, Yuanqing Cheng, Tianshu Hou, Bei Yu, “3DCoolFloor: Thermal-Aware Floorplanning with Differentiable Microchannel Co-Design”, ACM International Symposium on Physical Design (*ISPD*), Taipei, Mar. 31–Apr. 02, 2027.
 
-- \[C19\] {{<span id="paper-diffcool"></span>}}Siyuan Liang, *Zixiao Wang*, Chenghan Wang, Shanyi Li, Yushen Zhang, Leilei Jin, Zhen Zhuang, Ulf Schlichtmann, Bei Yu, Tsung-Yi Ho, “DiffCool: Label-Free Synthesis of Chip-Tailored Heat Sinks via Thermal-Aware Diffusion”, Conference on Neural Information Processing Systems (*NeurIPS*), Sydney, Australia, Dec. 06–12, 2026.
+- \[C19\] {{<span id="paper-diffcool"></span>}}Siyuan Liang, *Zixiao Wang*, Chenghan Wang, Shanyi Li, Yushen Zhang, Leilei Jin, Zhen Zhuang, Ulf Schlichtmann, Bei Yu, Tsung-Yi Ho, “[https://neurips.cc/virtual/2026/loc/sydney/poster/152390 DiffCool: Label-Free Synthesis of Chip-Tailored Heat Sinks via Thermal-Aware Diffusion]”, Conference on Neural Information Processing Systems (*NeurIPS*), Sydney, Australia, Dec. 06–12, 2026. ([papers/C19-NeurIPS2026-DiffCool.pdf paper]) ([papers/C19-NeurIPS2026-DiffCool-poster.png poster])
 
-- \[C18\] *Zixiao Wang*, Leilei Jin, Zhen Zhuang, Rongmei Chen, Bei Yu, “CSCO: A Backside-PDN-Aware Clock–Signal Co-Optimization Framework for Improved PPA”, IEEE/ACM International Conference on Computer-Aided Design (*ICCAD*), San Jose, Nov. 08–12, 2026. ([papers/C18-ICCAD2026-CSCO.pdf paper]) ([papers/C18-ICCAD2026-CSCO-slides.pdf slides])
+- \[C18\] *Zixiao Wang*, Leilei Jin, Zhen Zhuang, Rongmei Chen, Bei Yu, “CSCO: A Backside-PDN-Aware Clock–Signal Co-Optimization Framework for Improved PPA”, IEEE/ACM International Conference on Computer-Aided Design (*ICCAD*), San Jose, Nov. 08–12, 2026. ([papers/C18-ICCAD2026-CSCO.pdf paper]) ([papers/C18-ICCAD2026-CSCO-slides.pdf slides]) ([https://arxiv.org/abs/2607.13700 arXiv])
 
 - \[C17\] Chaofan Wang, Ziyang Yu, Su Zheng, *Zixiao Wang*, Yifan Shi, Bei Yu, “Moreau-ILT: Efficient Inverse Lithography Exploiting Weak Convexity”, IEEE/ACM International Conference on Computer-Aided Design (*ICCAD*), San Jose, Nov. 08–12, 2026. ([papers/C17-ICCAD2026-Moreau-ILT.pdf paper])
 
-- \[C16\] Wuqian Tang{{<sup>*</sup>}}, *Zixiao Wang*{{<sup>*&dagger;</sup>}}, Che-Chien Lin, Fong-Hua Fu, Laura Angélica Shion-Korsak, Xinyun Zhang, Bei Yu, Chun-Yao Wang{{<sup>&dagger;</sup>}}, “TAPCO: LLM-Guided Design-Adaptive Timing and Power Co-Optimization”, ACM/IEEE International Symposium on Machine Learning for CAD (*MLCAD*), Jeju, Sep. 07–09, 2026. ([papers/C16-MLCAD2026-TAPCO.pdf paper]) (Invited Paper)
+- \[C16\] Wuqian Tang{{<sup>*</sup>}}, *Zixiao Wang*{{<sup>*&dagger;</sup>}}, Che-Chien Lin, Fong-Hua Fu, Laura Angélica Shion-Korsak, Xinyun Zhang, Bei Yu, Chun-Yao Wang{{<sup>&dagger;</sup>}}, “TAPCO: LLM-Guided Design-Adaptive Timing and Power Co-Optimization”, ACM/IEEE International Symposium on Machine Learning for CAD (*MLCAD*), Jeju, Sep. 07–09, 2026. ([papers/C16-MLCAD2026-TAPCO.pdf paper]) ([papers/C16-MLCAD2026-TAPCO-slides.pdf slides]) ([https://zenodo.org/records/21566683 artifact]) (Invited Paper)
 
 - \[C15\] Leilei Jin, Haoyang Xu, Siyuan Liang, Zhen Zhuang, Zhou Hu, *Zixiao Wang*, Bei Yu, Rongmei Chen, Tsung-Yi Ho, “[https://doi.org/10.1145/3770743.3803953 BSPDN-Elite: A Comprehensive Framework for Optimizing Timing, Power and Routing Resources in BSPDN Designs]”, ACM/IEEE Design Automation Conference (*DAC*), Long Beach, Jul. 26–29, 2026. ([papers/C15-DAC2026-BSPDN-Elite.pdf paper])
 

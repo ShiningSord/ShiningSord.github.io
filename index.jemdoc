@@ -9,7 +9,7 @@ Assistant Professor\n
 [https://funh.hkust-gz.edu.cn/academics/microelectronics/faculty-members/ Microelectronics Thrust, Function Hub]\n
 [https://hkust-gz.edu.cn/ The Hong Kong University of Science and Technology (Guangzhou)]\n
 {{<span class="social-icons profile-icons"><a href="https://scholar.google.com/citations?user=tGKoPtkAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener"><img src="img/logo-scholar.svg" alt="Google Scholar" title="Google Scholar" /></a><a href="https://github.com/ShiningSord" target="_blank" rel="noopener"><img src="img/logo-github.svg" alt="GitHub" title="GitHub" /></a><a href="https://orcid.org/0009-0000-8179-0996" target="_blank" rel="noopener"><img src="img/logo-orcid.svg" alt="ORCID" title="ORCID" /></a></span>}}\n
-[cv.pdf?v=20261214-2 *Resume\/CV*] (as of December, 2026)
+[cv.pdf?v=20261217 *Resume\/CV*] (as of December, 2026)
 ~~~
 
 == Biography
@@ -67,7 +67,7 @@ My research focuses on large language models and generative AI for chip design a
 
 - \[C19\] {{<span id="paper-diffcool"></span>}}Siyuan Liang, *Zixiao Wang*, Chenghan Wang, Shanyi Li, Yushen Zhang, Leilei Jin, Zhen Zhuang, Ulf Schlichtmann, Bei Yu, Tsung-Yi Ho, “[https://neurips.cc/virtual/2026/loc/sydney/poster/152390 DiffCool: Label-Free Synthesis of Chip-Tailored Heat Sinks via Thermal-Aware Diffusion]”, Conference on Neural Information Processing Systems (*NeurIPS*), Sydney, Australia, Dec. 06–12, 2026. ([papers/C19-NeurIPS2026-DiffCool.pdf paper]) ([papers/C19-NeurIPS2026-DiffCool-poster.png poster])
 
-- \[C18\] *Zixiao Wang*, Leilei Jin, Zhen Zhuang, Rongmei Chen, Bei Yu, “CSCO: A Backside-PDN-Aware Clock–Signal Co-Optimization Framework for Improved PPA”, IEEE/ACM International Conference on Computer-Aided Design (*ICCAD*), San Jose, Nov. 08–12, 2026. ([papers/C18-ICCAD2026-CSCO.pdf paper]) ([papers/C18-ICCAD2026-CSCO-slides.pdf slides]) ([https://arxiv.org/abs/2607.13700 arXiv])
+- \[C18\] *Zixiao Wang*, Leilei Jin, Zhen Zhuang, Rongmei Chen, Bei Yu, “CSCO: A Backside-PDN-Aware Clock–Signal Co-Optimization Framework for Improved PPA”, IEEE/ACM International Conference on Computer-Aided Design (*ICCAD*), San Jose, Nov. 08–12, 2026. ([papers/C18-ICCAD2026-CSCO.pdf paper]) ([papers/C18-ICCAD2026-CSCO-slides.pdf slides])
 
 - \[C17\] Chaofan Wang, Ziyang Yu, Su Zheng, *Zixiao Wang*, Yifan Shi, Bei Yu, “Moreau-ILT: Efficient Inverse Lithography Exploiting Weak Convexity”, IEEE/ACM International Conference on Computer-Aided Design (*ICCAD*), San Jose, Nov. 08–12, 2026. ([papers/C17-ICCAD2026-Moreau-ILT.pdf paper])
 
@@ -85,7 +85,7 @@ My research focuses on large language models and generative AI for chip design a
 
 - \[C10\] Xinyun Zhang\*, *Zixiao Wang\**, Yurui Kuang, Bei Yu, “[https://doi.org/10.1109/ASP-DAC66049.2026.11420324 Video-based Visible-Event Cross-modal Person Re-identification for Edge AI Surveillance Systems]”, IEEE/ACM Asian and South Pacific Design Automation Conference (*ASPDAC*), Hong Kong, Jan. 19–22, 2026. ([papers/C9-ASPDAC2026-Event-ReID.pdf paper]) ([papers/C9-ASPDAC2026-Event-ReID-slides.pdf slides])
 
-- \[C9\] *Zixiao Wang*, Farzan Farnia, Zhenghao Lin, Yunheng Shen, Bei Yu, “[https://openaccess.thecvf.com/content/ICCV2025W/CEGIS/html/Wang_On_the_Distributed_Evaluation_of_Generative_Models_ICCVW_2025_paper.html On the Distributed Evaluation of Generative Models]”, IEEE/CVF International Conference on Computer Vision Workshops (*ICCVW*), Honolulu, Oct. 19–20, 2025, pp. 7703–7712. ([https://openaccess.thecvf.com/content/ICCV2025W/CEGIS/papers/Wang_On_the_Distributed_Evaluation_of_Generative_Models_ICCVW_2025_paper.pdf paper]) ([https://arxiv.org/abs/2310.11714 arXiv])
+- \[C9\] *Zixiao Wang*, Farzan Farnia, Zhenghao Lin, Yunheng Shen, Bei Yu, “[https://openaccess.thecvf.com/content/ICCV2025W/CEGIS/html/Wang_On_the_Distributed_Evaluation_of_Generative_Models_ICCVW_2025_paper.html On the Distributed Evaluation of Generative Models]”, IEEE/CVF International Conference on Computer Vision Workshops (*ICCVW*), Honolulu, Oct. 19–20, 2025, pp. 7703–7712. ([https://openaccess.thecvf.com/content/ICCV2025W/CEGIS/papers/Wang_On_the_Distributed_Evaluation_of_Generative_Models_ICCVW_2025_paper.pdf paper])
 
 - \[C8\] Ziyang Yu, Peng Xu, *Zixiao Wang*, Binwu Zhu, Qipan Wang, Yibo Lin, Runsheng Wang, Bei Yu, Martin Wong, “[https://doi.org/10.1109/DAC63849.2025.11133153 SDM-PEB: Spatial-Depthwise Mamba for Enhanced Post-Exposure Bake Simulation]”, ACM/IEEE Design Automation Conference (*DAC*), San Francisco, Jun. 22–25, 2025. ([papers/C8-DAC2025-PEB.pdf paper]) ([papers/C8-DAC2025-PEB-poster.pdf poster]) ([papers/C8-DAC2025-PEB-slides.pdf slides])
 
